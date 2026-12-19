@@ -1,80 +1,73 @@
 <div align="center">
 
-# 👋 Hey there, I'm Affan Ahmed Shariff
+# Hi, I'm Affan Ahmed Shariff
 
-### 🚀 Founder @ [Primeora Solutions](https://github.com/affanahmed2302-cmyk/primeora-website) · AI Automation & Full Stack Builder
+**1st year · B.Tech CSE · BMS College of Engineering, Bengaluru**
 
-**Building products that solve real business problems**
+Founder @ [Primora Solutions](https://github.com/affanahmed2302-cmyk/primeora-website) · Building products that ship
 
-[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-Visit_Me-0A66C2?style=for-the-badge)](https://affanahmed2302-cmyk.github.io/)
-[![Email](https://img.shields.io/badge/📧_Email-affanahmed2302@gmail.com-D14836?style=for-the-badge)](mailto:affanahmed2302@gmail.com)
-[![Location](https://img.shields.io/badge/📍_Bangalore-India-green?style=for-the-badge)](https://github.com/affanahmed2302-cmyk)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=About.me&logoColor=white)](https://affanahmed2302-cmyk.github.io/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:affanahmed2302@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/affanahmed2302-cmyk)
 
 </div>
 
 ---
 
-### 🔥 About Me
+### About
 
-```text
-🚀 Founder of Primeora Solutions — helping local businesses go digital
-🤖 Obsessed with AI Automation & building smart systems
-💻 Full Stack Developer (TypeScript • Go • React • Node)
-🎯 Currently crafting tools that actually ship value
-💡 Love turning complex problems into simple, elegant products
-```
+- Building **full-stack web apps**, campus tools, and small systems that run in production-style demos
+- Focus: **React / TypeScript**, **Firebase**, **Go**, and practical **AI automation** for local businesses
+- IDEALAB project: **[DineAR](https://github.com/affanahmed2302-cmyk/DineAR)** — QR-based AR restaurant ordering
+- Open to **internships**, collabs, and feedback on shipped work
 
 ---
 
-### 🛠️ Tech I Work With
+### Tech stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nodejs,go,python,nextjs,tailwind,mongodb,postgres,docker,git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nodejs,go,python,nextjs,tailwind,firebase,mongodb,postgres,docker,git,github,vercel,vscode" alt="Tech stack" />
 </p>
 
 ---
 
-### 🚀 Featured Projects
+### Featured projects
 
-| Project | Description | Tech |
-|---------|-------------|------|
-| **[Aether](https://github.com/affanahmed2302-cmyk/Aether)** | Fault-tolerant distributed key-value store with Raft-style consensus | Go |
-| **[SquadUp](https://github.com/affanahmed2302-cmyk/SquadUp)** | Professional campus squad app — offline party games + "I'm Free" | TypeScript |
-| **[Primeora Website](https://github.com/affanahmed2302-cmyk/primeora-website)** | Official site for Primeora Solutions — Digital A-Z for local businesses | TypeScript |
-| **[Hatch](https://github.com/affanahmed2302-cmyk/Hatch)** | BMSCE configured project | TypeScript |
+| Project | What it is | Stack | Links |
+|---------|------------|-------|-------|
+| **[DineAR](https://github.com/affanahmed2302-cmyk/DineAR)** | QR table ordering + 3D/AR food preview + staff dashboard (IDEALAB) | React, Firebase, model-viewer | [Live](https://dinear.vercel.app/?table=T01) · [Repo](https://github.com/affanahmed2302-cmyk/DineAR) |
+| **[Aether](https://github.com/affanahmed2302-cmyk/Aether)** | Fault-tolerant distributed key-value store (Raft-style) | Go | [Repo](https://github.com/affanahmed2302-cmyk/Aether) |
+| **[SquadUp](https://github.com/affanahmed2302-cmyk/SquadUp)** | Campus squad app — offline party games + availability | TypeScript | [Repo](https://github.com/affanahmed2302-cmyk/SquadUp) |
+| **[Hatch](https://github.com/affanahmed2302-cmyk/Hatch)** | Campus network for BMSCE — teams & clubs | TypeScript, Supabase | [Repo](https://github.com/affanahmed2302-cmyk/Hatch) |
+| **[Primora Website](https://github.com/affanahmed2302-cmyk/primeora-website)** | Company site for Primora Solutions | TypeScript | [Repo](https://github.com/affanahmed2302-cmyk/primeora-website) |
 
 ---
 
-### 📊 GitHub Stats
+### GitHub stats
 
 <div align="center">
-  <img height="160em" src="https://github-readme-stats.vercel.app/api?username=affanahmed2302-cmyk&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" />
-  <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=affanahmed2302-cmyk&layout=compact&theme=tokyonight&hide_border=true" />
+  <img height="160em" src="https://github-readme-stats.vercel.app/api?username=affanahmed2302-cmyk&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub stats" />
+  <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=affanahmed2302-cmyk&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 </div>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=affanahmed2302-cmyk&theme=tokyonight&hide_border=true" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=affanahmed2302-cmyk&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
 
 ---
 
-### 🌐 Connect With Me
+### Connect
 
 <p align="center">
-  <a href="https://affanahmed2302-cmyk.github.io/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=About.me&logoColor=white"/></a>
-  <a href="mailto:affanahmed2302@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://github.com/affanahmed2302-cmyk"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"/></a>
+  <a href="https://affanahmed2302-cmyk.github.io/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=About.me&logoColor=white" alt="Portfolio"/></a>
+  <a href="mailto:affanahmed2302@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://github.com/affanahmed2302-cmyk"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 </p>
-
----
 
 <div align="center">
 
-### ✨ "Code is poetry. Products are the stories we tell."
+**Ship work that runs — not only slides.**
 
-**Thanks for stopping by!**  
-If you like what you see, drop a ⭐ on my repos or say hi 👋
-
-<img src="https://komarev.com/ghpvc/?username=affanahmed2302-cmyk&style=flat-square&color=blue" alt="Profile views"/>
+<img src="https://komarev.com/ghpvc/?username=affanahmed2302-cmyk&style=flat-square&color=0A66C2" alt="Profile views"/>
 
 </div>
